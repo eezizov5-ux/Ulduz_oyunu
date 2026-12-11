@@ -1,4 +1,4 @@
-namespace Star_Game
+namespace Ulduz_oyunu
 {
     internal static class Program
     {
