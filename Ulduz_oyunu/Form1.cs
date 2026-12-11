@@ -1,7 +1,7 @@
 using System;
 using System.Windows.Forms;
 
-namespace Star_Game
+namespace Ulduz_oyunu
 {
     public partial class Form1 : Form
     {
